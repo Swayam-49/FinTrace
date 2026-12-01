@@ -1,6 +1,6 @@
 # FinTrace AI
 
-**Intelligent Financial & Business Document Analysis** · CSE472 — Deep Learning for Natural Language Processing
+**Intelligent Financial & Business Document Analysis** · Deep Learning for Natural Language Processing
 
 FinTrace AI is an NLP-powered financial document analysis workspace that extracts key business metrics, analyzes financial-language sentiment, validates cross-period changes, and retrieves source-backed evidence linked to original page numbers.
 
