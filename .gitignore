@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.DS_Store
+.pytest_cache/
+/models/
+/fintrace_runs/
+AGENTS.md
+app_backup.py
+notebooks/FinTrace_CSE472_Experiments.ipynb

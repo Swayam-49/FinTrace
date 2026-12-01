@@ -1,0 +1,6 @@
+method,rank,query,fictional_passage,similarity
+TF-IDF,,What caused pressure on profitability?,No passage had overlapping terms,0.0
+MiniLM,1,What caused pressure on profitability?,Operating margin declined because infrastructure costs increased.,0.3822542428970337
+MiniLM,2,What caused pressure on profitability?,Revenue growth accelerated due to enterprise customer demand.,0.3776971101760864
+MiniLM,3,What caused pressure on profitability?,The company invested in research and development for new products.,0.3040296733379364
+MiniLM,4,What caused pressure on profitability?,The annual report describes employee training and new office locations.,0.0050232745707035065

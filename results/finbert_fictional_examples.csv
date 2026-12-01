@@ -1,0 +1,10 @@
+fictional_sentence,label,model_score
+Revenue increased due to strong demand in the enterprise segment.,positive,0.9590529799461365
+Revenue increased due to strong demand in the enterprise segment.,neutral,0.02424512431025505
+Revenue increased due to strong demand in the enterprise segment.,negative,0.016701912507414818
+Higher operating costs placed pressure on quarterly margins.,negative,0.9720160365104675
+Higher operating costs placed pressure on quarterly margins.,neutral,0.0194860827177763
+Higher operating costs placed pressure on quarterly margins.,positive,0.008497945964336395
+The company maintained its previous outlook for the next quarter.,neutral,0.6559411287307739
+The company maintained its previous outlook for the next quarter.,positive,0.2739933133125305
+The company maintained its previous outlook for the next quarter.,negative,0.07006558775901794

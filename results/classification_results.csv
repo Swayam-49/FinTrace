@@ -1,0 +1,3 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,dataset,split,seed,notes
+TF-IDF + Logistic Regression,0.7710344827586207,0.7310591917462892,0.7323726509089026,0.7315287573948082,Financial PhraseBank v1.0 (sentences_50agree),stratified 70/15/15 (train/validation/test),42,Held-out test. Train-only unigram/bigram TF-IDF and class-weighted logistic regression.
+BiLSTM,0.6013793103448276,0.5287907787113884,0.5715290409544855,0.539803070544961,Financial PhraseBank v1.0 (sentences_50agree),stratified 70/15/15 (train/validation/test),42,"Held-out test. Packed sequences, training-only vocabulary, selected epoch 3 by validation macro-F1."

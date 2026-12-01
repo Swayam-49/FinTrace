@@ -1,0 +1,31 @@
+{
+  "dataset": "Financial PhraseBank v1.0 (sentences_50agree)",
+  "source": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/main/data/FinancialPhraseBank-v1.0.zip",
+  "archive_sha256": "0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6",
+  "license": "CC BY-NC-SA 3.0",
+  "label_ids": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "split": "stratified 70/15/15 (train/validation/test)",
+  "seed": 42,
+  "source_rows": 4846,
+  "duplicate_rows_removed": 9,
+  "conflicting_or_empty_rows_removed": 4,
+  "split_counts": {
+    "train": 3383,
+    "validation": 725,
+    "test": 725
+  },
+  "normalized_text": "NFKC, casefold, collapse whitespace",
+  "token_pattern": "(?u)(?:[$\u20ac\u00a3\u20b9]\\s*)?[+-]?\\d+(?:[.,/-]\\d+)*(?:\\s*%)?|\\b[^\\W\\d_]+(?:['\u2019\\-][^\\W\\d_]+)*\\b",
+  "device": "CPU",
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "3.0.0",
+    "scikit-learn": "1.8.0",
+    "torch": "2.4.1"
+  }
+}

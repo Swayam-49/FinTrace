@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,dataset,split,seed,notes
+TF-IDF + Logistic Regression,0.7710344827586207,0.7310591917462892,0.7323726509089026,0.7315287573948082,Financial PhraseBank v1.0 (sentences_50agree),stratified 70/15/15 (train/validation/test),42,Held-out test. Train-only unigram/bigram TF-IDF and class-weighted logistic regression.
+BiLSTM,0.5903448275862069,0.5242519241976649,0.5771901605006939,0.5330377205705145,Financial PhraseBank v1.0 (sentences_50agree),stratified 70/15/15 (train/validation/test),42,"Held-out test. Packed sequences, training-only vocabulary, selected epoch 3 by validation macro-F1."
+DistilBERT (fine-tuned),0.8455172413793104,0.8270475213362269,0.8410491089697656,0.8337445779381395,Financial PhraseBank v1.0 (sentences_50agree),stratified 70/15/15 (train/validation/test),42,Held-out test. Base checkpoint distilbert/distilbert-base-uncased. Selected by validation macro-F1.
